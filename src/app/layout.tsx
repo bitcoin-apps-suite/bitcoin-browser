@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Bitcoin DNS Portal',
-  description: 'Decentralized DNS on BSV blockchain with shareholder governance',
+  description: 'Decentralized DNS on BSV blockchain',
 }
 
 export default function RootLayout({

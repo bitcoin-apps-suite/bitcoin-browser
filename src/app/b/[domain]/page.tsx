@@ -258,7 +258,7 @@ export default function SubdomainPage({ params }: SubdomainPageProps) {
           <div className="max-w-7xl mx-auto px-6">
             <div className="bg-gray-800 border border-gray-700 rounded-lg p-8">
               <h3 className="text-2xl font-bold text-white mb-6">About This Domain</h3>
-              <Amendments items={[AMENDMENT_TEXT.noDividends]} />
+              <Amendments items={[AMENDMENT_TEXT.noDividends, 'the site description, which mentioned "shareholder governance", has been rewritten as "Decentralized DNS on BSV blockchain".']} />
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div>
