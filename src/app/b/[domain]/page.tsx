@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { Globe, Users, TrendingUp, Settings, Lock } from 'lucide-react';
 import WalletConnect from '@/components/auth/WalletConnect';
 import { WalletConnection } from '@/lib/wallet/types';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 interface DomainInfo {
   domain: string;
@@ -257,6 +258,7 @@ export default function SubdomainPage({ params }: SubdomainPageProps) {
           <div className="max-w-7xl mx-auto px-6">
             <div className="bg-gray-800 border border-gray-700 rounded-lg p-8">
               <h3 className="text-2xl font-bold text-white mb-6">About This Domain</h3>
+              <Amendments items={[AMENDMENT_TEXT.noDividends]} />
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div>
@@ -264,7 +266,7 @@ export default function SubdomainPage({ params }: SubdomainPageProps) {
                   <ul className="space-y-2 text-gray-300">
                     <li>• Token-weighted voting system</li>
                     <li>• Democratic content decisions</li>
-                    <li>• Transparent revenue distribution</li>
+                    <li>• <del>Transparent revenue distribution</del> <AmendmentMark n={1} /></li>
                     <li>• BRC-100 protocol compliance</li>
                   </ul>
                 </div>
